@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact | Jutt Cars</title>
+    <link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+    <header>
+        <div class="brand">
+            <a href="index.html" class="logo-link">
+                <img src="../images/logo.png" alt="Jutt Cars logo" width="110" height="110">
+            </a>
+            <h1>Jutt Cars</h1>
+        </div>
+
+        <ul>
+            <li><a href="../index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <li><a href="faq.html">FAQ</a></li>
+        </ul>
+    </header>
+
+    <main class="contact-form">
+        <h2>Contact Us</h2>
+        <p>Send us a message and we'll get back to you.</p>
+
+        <form action="https://formspree.io/f/YOUR_FORM_ID" method="POST">
+            <label for="name">Name</label>
+            <input type="text" id="name" name="name" required>
+
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" required>
+
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="6" required></textarea>
+
+            <input type="hidden" name="_next" value="contact.html">
+
+            <button type="submit">Send message</button>
+        </form>
+    </main>
+</body>
+</html>
