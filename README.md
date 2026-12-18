@@ -1,4 +1,6 @@
 # # Professional Website for a Car Dealership — Jutt Cars LTD
+<img width="556" height="358" alt="website" src="https://github.com/user-attachments/assets/0bc8df1a-cb86-4c12-8f14-cfcb3d927e79" />
+
 
 #### The business needs a brochure-style website that:
 Jutt Cars LTD is a car importation and sales business in Tallaght, Dublin 24. It imports quality used passenger vehicles from Japan for resale in Ireland, focusing on German and Japanese makes such as Volkswagen, Audi, BMW, Toyota, Nissan and Honda.
