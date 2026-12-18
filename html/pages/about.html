@@ -1,44 +1,118 @@
-<!DOCTYPE html>
+<!doctype html>
+<!-- Tells the browser this is an HTML5 page. -->
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>About | Jutt Cars</title>
+    <!-- Character set and mobile viewport: stop text looking garbled and make the page scale on phones. -->
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <!-- The name shown in the browser tab. -->
+    <title>About | Jutt Cars LTD</title>
+
+    <!-- Shared styles first, then this page's own styles, so the page can override them. -->
     <link rel="stylesheet" href="../../css/base.css">
     <link rel="stylesheet" href="../../css/layout.css">
     <link rel="stylesheet" href="../../css/components.css">
     <link rel="stylesheet" href="../../css/pages/about.css">
 </head>
-<body>
+<!-- The page-about class lets CSS target this page only. -->
+<body class="page-about">
+
+    <!-- Skip link: lets keyboard users jump past the navigation to #content. -->
+    <a class="skip-link" href="#content">Skip to content</a>
+
+    <!-- Site header: logo, name, and navigation. Shared across pages. -->
     <header class="site-header">
         <div class="brand">
-            <a href="../pages/home.html" class="logo-link">
-                <img src="../../images/logo.png" alt="Jutt Cars logo" width="110" height="110">
+            <a href="home.html" class="logo-link">
+                <img src="../../images/Logo.png" alt="Jutt Cars logo" width="100" height="100">
             </a>
             <p class="brand-name">Jutt Cars</p>
         </div>
-
+        <!-- aria-current="page" marks this page's link, so screen readers and the CSS know where the visitor is. -->
         <nav aria-label="Main">
             <ul>
-                <li><a href="../pages/home.html">Home</a></li>
+                <li><a href="home.html">Home</a></li>
                 <li><a href="about.html" aria-current="page">About</a></li>
-                <li><a href="../pages/contact.html">Contact</a></li>
-                <li><a href="../pages/faq.html">FAQ</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="faq.html">FAQ</a></li>
             </ul>
         </nav>
     </header>
 
-    <main class="about">
-        <h2>About Jutt Cars</h2>
-        <p>Write a short introduction about your business here: what you do, where you're based and why customers should choose you.</p>
-        <p>Add a second paragraph with more detail, such as your experience, the types of vehicles you sell or service, and your opening hours.</p>
+    <!-- The main content. id="content" is the target of the skip link. -->
+    <main id="content">
+
+        <!-- Intro: the eyebrow, the headline, and a short summary of the business. -->
+        <section class="about-hero">
+            <div class="wrap">
+                <p class="eyebrow">About Jutt Cars</p>
+                <h1>Japanese cars, inspected and warrantied before they reach you.</h1>
+                <p class="lead">Jutt Cars LTD is a car importing and sales business based in Tallaght, Dublin 24. We specialise in importing vehicles from Japan, and every car we sell is serviced, inspected, and warrantied.</p>
+            </div>
+        </section>
+
+        <!-- What we do: three cards, one for each service. -->
+        <section class="wrap section" aria-labelledby="do-title">
+            <!-- aria-labelledby links this section to its heading, so screen readers announce the section name. -->
+            <h2 id="do-title">What we do</h2>
+            <div class="about-grid">
+                <article class="card">
+                    <h3>Imports from Japan</h3>
+                    <p>We specialise in bringing vehicles from Japan to Ireland, so you can choose from a wider range of cars than the local market offers.</p>
+                </article>
+                <article class="card">
+                    <h3>Serviced, inspected, warrantied</h3>
+                    <p>All our stock is serviced and inspected before sale, and comes with a warranty, so you know what you are buying.</p>
+                </article>
+                <article class="card">
+                    <h3>Trade-ins and parts</h3>
+                    <p>We take trade-ins against a new purchase, and we can help you source parts for your vehicle.</p>
+                </article>
+            </div>
+        </section>
+
+        <!-- Promise: a full-width red band that makes the page's main message stand out. -->
+        <section class="promise" aria-labelledby="promise-title">
+            <div class="wrap promise-inner">
+                <h2 id="promise-title">Our promise</h2>
+                <p>Every car is serviced, inspected, and warrantied before it leaves our forecourt. We would rather tell you about a problem before you buy than after.</p>
+            </div>
+        </section>
+
+        <!-- Location: where the business is, with the address in a styled box. -->
+        <section class="wrap section" aria-labelledby="visit-title">
+            <div class="visit">
+                <div>
+                    <h2 id="visit-title">Visit us in Tallaght</h2>
+                    <p>We are based in Tallaght, Dublin 24. Call or email us to arrange a visit, or to talk through a car you have in mind.</p>
+                </div>
+                <!-- address is the correct element for contact details. -->
+                <address>
+                    <strong>Jutt Cars LTD</strong><br>
+                    Tallaght, Dublin 24<br>
+                    Ireland
+                </address>
+            </div>
+        </section>
+
+        <!-- Closing call to action: a link to the contact page. -->
+        <section class="wrap cta-band">
+            <div>
+                <h2>If we can be of any assistance, please get in touch.</h2>
+                <p>Ask about a car, a trade-in, or a part you are looking for.</p>
+            </div>
+            <a class="btn btn-primary" href="contact.html">Contact us</a>
+        </section>
+
     </main>
 
+    <!-- Footer: shared across pages. -->
     <footer class="site-footer">
         <div class="footer-inner">
             <p>&copy; Jutt Cars LTD. Tallaght, Dublin 24.</p>
-            <p><a href="../pages/contact.html">Contact</a> · <a href="../pages/faq.html">FAQ</a> · <a href="../pages/about.html">About</a></p>
+            <p><a href="contact.html">Contact</a> · <a href="faq.html">FAQ</a> · <a href="about.html">About</a></p>
         </div>
     </footer>
+
 </body>
 </html>

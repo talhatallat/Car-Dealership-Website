@@ -1,8 +1,84 @@
-/* about.css: about page only. */
-.about-main {
-  padding-block: 40px;
-  display: grid;
-  gap: 16px;
-  max-width: 760px;
+/* about.css: styles for the About page only. Shared styles live in base, layout and components. */
+
+/* Hero: large headline with a red bar underneath to separate it from the content below. */
+.about-hero {
+  padding-block: 64px 48px;
+  border-bottom: 6px solid var(--accent);
 }
-.about-main p { margin: 0; }
+.about-hero .wrap { padding-inline: max(16px, env(safe-area-inset-left, 0px)); }
+.about-hero h1 {
+  font-size: clamp(2rem, 5vw, 3.4rem);   /* scales between phone and desktop sizes */
+  letter-spacing: -0.02em;
+  max-width: 22ch;                        /* keeps the headline to a few short lines */
+  margin: 0 0 20px;
+}
+
+/* Small uppercase label above the headline. */
+.eyebrow {
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  font-size: 0.8rem;
+  font-weight: 700;
+  color: var(--fg);
+  margin: 0 0 14px;
+}
+.lead { font-size: 1.1rem; max-width: 60ch; margin: 0; }
+
+/* Section spacing and headings. */
+.section { padding-block: 56px; }
+.section h2 { font-size: 1.8rem; margin: 0 0 24px; }
+
+/* Service cards: one column on phones, three on wider screens (see the media query at the bottom). */
+.about-grid {
+  display: grid;
+  gap: 20px;
+  grid-template-columns: 1fr;
+}
+.about-grid .card h3 { margin: 0 0 10px; font-size: 1.15rem; }
+.about-grid .card p { margin: 0; }
+
+/* Promise band: full-width accent colour. Padding is set on the band, so it reaches the screen edges. */
+.promise {
+  background: var(--accent);
+  padding-block: 56px;
+  padding-inline: max(16px, env(safe-area-inset-left, 0px));
+}
+.promise-inner { max-width: 760px; }
+.promise h2 { color: var(--accent-fg); font-size: 1.8rem; margin: 0 0 14px; }
+.promise p { color: var(--accent-fg); font-size: 1.1rem; margin: 0; }
+
+/* Location: text and address side by side on wide screens, stacked on phones. */
+.visit { display: grid; gap: 24px; }
+.visit h2 { margin: 0 0 10px; font-size: 1.8rem; }
+.visit p { margin: 0; }
+.visit address {
+  font-style: normal;                     /* removes the default italics from the address element */
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-left: 4px solid var(--accent);   /* accent edge makes the address stand out */
+  border-radius: 12px;
+  padding: 20px;
+  align-self: start;
+}
+
+/* Closing call to action, matching the home page. */
+.cta-band {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  padding: 32px;
+  margin-block: 24px 56px;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 12px;
+}
+.cta-band h2 { margin: 0 0 6px; font-size: 1.4rem; }
+.cta-band p { margin: 0; }
+
+/* Wider screens: three service columns, and the location text beside the address. */
+@media (min-width: 720px) {
+  .about-grid { grid-template-columns: repeat(3, 1fr); }
+  .visit { grid-template-columns: 1fr 1fr; align-items: center; }
+}
