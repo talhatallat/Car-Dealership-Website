@@ -1,6 +1,6 @@
 /* base.css: loaded by every page. Your original colour scheme. */
 :root {
-  --bg: rgb(142, 148, 150);
+  --bg: rgb(19, 20, 20);
   --surface: #333333;
   --field: #333333;
   --fg: #ffffff;

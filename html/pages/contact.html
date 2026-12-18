@@ -1,118 +1,116 @@
 <!DOCTYPE html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Contact | Jutt Cars</title>
-    <link rel="stylesheet" href="../../css/pages/contact.css">
-    <link rel="stylesheet" href="../../css/base.css">
-    <link rel="stylesheet" href="../../css/layout.css">
-    <link rel="stylesheet" href="../../css/components.css">
-</head>
-<body>
-    <header class="site-header">
-        <div class="brand">
-            <a href="../pages/contact.html" class="logo-link">
-                <img src="../../images/logo.png" alt="Jutt Cars logo" width="110" height="110">
-            </a>
-            <h1>Jutt Cars</h1>
-        </div>
-        <nav aria-label="Main">
-            <ul>
-                <li><a href="../pages/home.html">Home</a></li>
-                <li><a href="../pages/about.html">About</a></li>
-                <li><a href="../pages/contact.html" aria-current="page">Contact</a></li>
-                <li><a href="../pages/faq.html">FAQ</a></li>
-            </ul>
-        </nav>
-    </header>
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>Contact | Jutt Cars</title>
+        <link rel="stylesheet" href="../../css/base.css">
+        <link rel="stylesheet" href="../../css/layout.css">
+        <link rel="stylesheet" href="../../css/components.css">
+        <link rel="stylesheet" href="../../css/pages/contact.css">
+    </head>
+    <body class="page-contact">
 
-    <div class="wrap">
-        <header>
-        <h1>Contact us</h1>
-        <p>Tell us what you need and we will reply within one working day. Pick a topic so the right person sees your message first.</p>
+        <a class="skip-link" href="#content">Skip to content</a>
+
+        <header class="site-header">
+            <div class="brand">
+                <a href="home.html" class="logo-link">
+                    <img src="../../images/Logo.png" alt="Jutt Cars logo" width="100" height="100">
+                </a>
+                <p class="brand-name">Jutt Cars</p>
+            </div>
+            <nav aria-label="Main">
+                <ul>
+                    <li><a href="home.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="contact.html" aria-current="page">Contact</a></li>
+                    <li><a href="faq.html">FAQ</a></li>
+                </ul>
+            </nav>
         </header>
 
-        <div class="grid">
-            <section class="card" aria-labelledby="ch-title">
-                <h2 id="ch-title">Other ways to reach us</h2>
-                <div class="channels">
-                    <div class="channel">
-                        <span class="label">Email</span>
-                        <span class="value">juttcarsltd@gmail.com</span>
-                        <button class="copy" type="button" data-copy="juttcarsltd@gmail.com">Copy address</button>
-                    </div> 
-                    <div class="channel">
-                        <span class="label">Phone</span>
-                        <span class="value">+353 894457750</span>
-                        <button class="copy" type="button" data-copy="+353 894457750">Copy number</button>
-                    </div>
-                    <div class="channel">
-                        <span class="label">Office</span>
-                        <span class="value">Tallaght, Dublin 24</span>
-                    </div>
-                </div>
-                <p class="hours"><span id="open-status">Checking hours…</span><br>Mon to Fri, 09:00 to 17:30 (Irish time)</p>
-            </section>
+        <div class="wrap" id="content">
+            <header class="intro">
+                <h1>Contact us</h1>
+                <p>Tell us what you need and we will reply within one working day. Pick a topic so the right person sees your message first.</p>
+            </header>
 
-            <section class="card" aria-labelledby="form-title">
-                <h2 id="form-title">Send a message</h2>
-                <form id="contact-form" action="https://formsubmit.co/juttcarsltd@gmail.com" method="POST" novalidate>
-                    <input type="hidden" name="_subject" value="New message from your website">
-                    <input type="hidden" name="_template" value="table">
-                    <input type="hidden" name="_captcha" value="false">
-                    <!-- Optional: send visitors to your own thank-you page instead of FormSubmit's. -->
-                    <input type="hidden" name="_next" value="http://127.0.0.1:3000/html/pages/thanks.html">
-                   
-                    <div class="field">
-                        <span class="legend" id="topic-legend">Topic <span class="req">(choose one)</span></span>
-                        <div class="chips" role="radiogroup" aria-labelledby="topic-legend">
-                            <label class="chip"><input type="radio" name="topic" value="Sales"><span>Sales</span></label>
-                            <label class="chip"><input type="radio" name="topic" value="Support"><span>Support</span></label>
-                            <label class="chip"><input type="radio" name="topic" value="Partnership"><span>Partnership</span></label>
-                            <label class="chip"><input type="radio" name="topic" value="Other"><span>Something else</span></label>
+            <div class="grid">
+                <section class="card" aria-labelledby="ch-title">
+                    <h2 id="ch-title">Other ways to reach us</h2>
+                    <div class="channels">
+                        <div class="channel">
+                            <span class="label">Email</span>
+                            <span class="value">juttcarsltd@gmail.com</span>
+                            <button class="copy" type="button" data-copy="juttcarsltd@gmail.com">Copy address</button>
                         </div>
-                        <div class="error" id="topic-error" role="alert"></div>
+                        <div class="channel">
+                            <span class="label">Phone</span>
+                            <span class="value">+353 894457750</span>
+                            <button class="copy" type="button" data-copy="+353 894457750">Copy number</button>
+                        </div>
+                        <div class="channel">
+                            <span class="label">Office</span>
+                            <span class="value">Tallaght, Dublin 24</span>
+                        </div>
                     </div>
+                    <p class="hours"><span id="open-status">Checking hours…</span><br>Mon to Fri, 09:00 to 17:30 (Irish time)</p>
+                </section>
 
-                    <div class="field">
-                        <label for="name">Name <span class="req">(required)</span></label>
-                        <input id="name" name="name" type="text" autocomplete="name" aria-describedby="name-error">
-                        <div class="error" id="name-error" role="alert"></div>
-                    </div>
+                <section class="card" aria-labelledby="form-title">
+                    <h2 id="form-title">Send a message</h2>
+                    <form id="contact-form" novalidate>
+                        <div class="field">
+                            <span class="legend" id="topic-legend">Topic <span class="req">(choose one)</span></span>
+                            <div class="chips" role="radiogroup" aria-labelledby="topic-legend">
+                                <label class="chip"><input type="radio" name="topic" value="Sales"><span>Sales</span></label>
+                                <label class="chip"><input type="radio" name="topic" value="Support"><span>Support</span></label>
+                                <label class="chip"><input type="radio" name="topic" value="Partnership"><span>Partnership</span></label>
+                                <label class="chip"><input type="radio" name="topic" value="Other"><span>Something else</span></label>
+                            </div>
+                            <div class="error" id="topic-error" role="alert"></div>
+                        </div>
 
-                    <div class="field">
-                        <label for="email-input">Email <span class="req">(required)</span></label>
-                        <input id="email-input" name="email" type="email" autocomplete="email" aria-describedby="email-error">
-                        <div class="error" id="email-error" role="alert"></div>
-                    </div>
+                        <div class="field">
+                            <label for="name">Name <span class="req">(required)</span></label>
+                            <input id="name" name="name" type="text" autocomplete="name" aria-describedby="name-error">
+                            <div class="error" id="name-error" role="alert"></div>
+                        </div>
 
-                    <div class="field">
-                        <label for="message">Message <span class="req">(required)</span></label>
-                        <textarea id="message" name="message" maxlength="1000" aria-describedby="message-error message-count"></textarea>
-                        <div class="hint"><span id="message-count">0 / 1000</span></div>
-                        <div class="error" id="message-error" role="alert"></div>
-                    </div>
+                        <div class="field">
+                            <label for="email-input">Email <span class="req">(required)</span></label>
+                            <input id="email-input" name="email" type="email" autocomplete="email" aria-describedby="email-error">
+                            <div class="error" id="email-error" role="alert"></div>
+                        </div>
 
-                    <div class="actions">
-                        <input type="text" name="_honey" tabindex="-1" autocomplete="off" style="display:none">
-                        <button class="submit" type="submit" id="submit-btn">Send message</button>
-                        <span class="status" id="status" role="status" aria-live="polite"></span>
-                    </div>
-                    <p class="reply-note">We only use your details to answer this message.</p>
-                </form>
-            </section>
+                        <div class="field">
+                            <label for="message">Message <span class="req">(required)</span></label>
+                            <textarea id="message" name="message" maxlength="1000" aria-describedby="message-error message-count"></textarea>
+                            <div class="hint"><span id="message-count">0 / 1000</span></div>
+                            <div class="error" id="message-error" role="alert"></div>
+                        </div>
+
+                        <div class="actions">
+                            <input type="text" name="_honey" tabindex="-1" autocomplete="off" style="display:none">
+                            <button class="submit" type="submit" id="submit-btn">Send message</button>
+                            <span class="status" id="status" role="status" aria-live="polite"></span>
+                        </div>
+                        <p class="reply-note">We only use your details to answer this message.</p>
+                    </form>
+                </section>
+            </div>
         </div>
-    </div>
 
-    <script src="../../js/pages/contact.js" defer></script>
+        <footer class="site-footer">
+            <div class="footer-inner">
+                <p>&copy; Jutt Cars LTD. Tallaght, Dublin 24.</p>
+                <p><a href="contact.html">Contact</a> · <a href="faq.html">FAQ</a> · <a href="about.html">About</a></p>
+            </div>
+        </footer>
 
-    <footer class="site-footer">
-        <div class="footer-inner">
-            <p>&copy; Jutt Cars LTD. Tallaght, Dublin 24.</p>
-            <p><a href="../pages/contact.html">Contact</a> · <a href="../pages/faq.html">FAQ</a> · <a href="../pages/about.html">About</a></p>
-        </div>
-    </footer>
-    
-</body>
+        <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+        <script src="../../js/pages/contact.js" defer></script>
+    </body>
 </html>
