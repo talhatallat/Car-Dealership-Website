@@ -1,0 +1,50 @@
+/* base.css: loaded by every page. Your original colour scheme. */
+:root {
+  --bg: rgb(142, 148, 150);
+  --surface: #333333;
+  --field: #333333;
+  --fg: #ffffff;
+  --muted: #f2f2f2;
+  --line: #333333;
+  --heading: rgb(255, 0, 0);
+  --nav: #333333;
+  --nav-hover: #111111;
+  --accent: rgb(255, 0, 13);
+  --accent-fg: #ffffff;
+  --ok: rgb(0, 255, 0);
+  --err: rgb(255, 0, 13);
+  --focus: #111111;
+  color-scheme: light;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font: 16px/1.6 "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+  background: var(--bg);
+  color: var(--fg);
+}
+
+h1 { color: var(--heading); line-height: 1.2; text-wrap: balance; }
+h2, h3 { color: var(--fg); line-height: 1.2; text-wrap: balance; }
+p { color: var(--fg); }
+a { color: var(--accent); }
+img { max-width: 100%; display: block; }
+
+:focus-visible { outline: 2px solid var(--focus); outline-offset: 3px; }
+
+.skip-link { position: absolute; left: -999px; }
+.skip-link:focus { left: 16px; top: 8px; background: var(--surface); color: var(--fg); padding: 8px 12px; z-index: 10; }
+
+/* Page content gutter: keeps text clear of the screen edge and phone system bars */
+.wrap {
+  max-width: 1120px;
+  margin: 0 auto;
+  padding-left: max(16px, env(safe-area-inset-left, 0px));
+  padding-right: max(16px, env(safe-area-inset-right, 0px));
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * { transition: none !important; animation: none !important; }
+}

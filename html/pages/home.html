@@ -5,36 +5,148 @@
     <!-- header -->
     <head>
         <title>Jutt Cars LTD</title>
-        <link rel="stylesheet" href="../../css/home.css">
+        <link rel="stylesheet" href="../../css/base.css">
+        <link rel="stylesheet" href="../../css/layout.css">
+        <link rel="stylesheet" href="../../css/components.css">
+        <link rel="stylesheet" href="../../css/pages/home.css">
     </head>
 
     <!-- header -->
-    <header>
+    <header class="site-header">
         <div class="brand">
-            <a href="" target="_blank" class="logo-link">
+            <a href="home.html" target="_blank" class="logo-link">
                 <img src="../../images/Logo.png" alt="Jutt Cars logo" width="110" height="110">
             </a>
             <h1>Jutt Cars</h1>
         </div>
-
-        <ul>
-            <li><a href="home.html">Home</a></li>
-            <li><a href="../pages/about.html">About</a></li>
-            <li><a href="../pages/contact.html">Contact</a></li>
-            <li><a href="../pages/faq.html">FAQ</a></li>
-        </ul>
+        <nav aria-label="Main">
+            <ul>
+                <li><a href="home.html"aria-current="page">Home</a></li>
+                <li><a href="../pages/about.html">About</a></li>
+                <li><a href="../pages/contact.html">Contact</a></li>
+                <li><a href="../pages/faq.html">FAQ</a></li>
+            </ul>
+        </nav>
     </header>
 
     <body>
-        <!-- body content -->
-        <!-- <a href="https://microbit.org" target="_blank"><img src="Logo.png" alt="BBC Microbit" width="800" height="500"></a> -->
-        <p class="abcdef">Importing high-quality <u>Cars</u>. <b></b></p>
-        <button type="button"><a href="https://microbit.org" target="_blank">Click me</a></button>
 
+        <main>
 
-        <div>
+            <!-- Hero -->
+            <section class="hero">
+                <div class="wrap hero-inner">
+                    <div class="hero-text">
+                        <p class="eyebrow">Direct imports from Japan</p>
+                        <h1>Quality used cars, imported from Japan to your door.</h1>
+                        <p class="lead">We source, inspect and ship vehicles from Japanese auctions and dealers. Browse our current stock or tell us what you are looking for.</p>
+                        <div class="cta-row">
+                            <a class="btn btn-primary" href="#cars">Browse cars</a>
+                            <a class="btn btn-ghost" href="contact.html">Request a car</a>
+                        </div>
+                    </div>
+                    <img class="hero-img" src="../../images/hero-car.jpg" alt="A used car ready for shipping" width="1200" height="800">
+                </div>
+            </section>
 
-        </div>
+            <!-- Trust points: replace with statements that are true for your business -->
+            <section class="wrap trust" aria-label="Why buy from us">
+                <ul>
+                    <li><strong>Inspected</strong><span>Each car is checked before purchase.</span></li>
+                    <li><strong>Transparent</strong><span>You see the full cost before you commit.</span></li>
+                    <li><strong>Supported</strong><span>We guide you from order to collection.</span></li>
+                </ul>
+            </section>
+
+            <!-- How it works -->
+            <section class="wrap section" aria-labelledby="how-title">
+                <h2 id="how-title">How importing works</h2>
+                <ol class="steps">
+                    <li><h3>Choose</h3><p>Browse our stock or tell us the make, model and budget.</p></li>
+                    <li><h3>Buy</h3><p>We bid or buy on your behalf and inspect the vehicle.</p></li>
+                    <li><h3>Ship</h3><p>The car is shipped from Japan and cleared for import.</p></li>
+                    <li><h3>Collect</h3><p>Collect it, or arrange delivery to your address.</p></li>
+                </ol>
+            </section>
+
+            <!-- Car listings: replace the example cards with your real stock -->
+            <section class="wrap section" id="cars" aria-labelledby="cars-title">
+                <div class="section-head">
+                    <h2 id="cars-title">Cars available now</h2>
+                    <p>Prices and availability change often. Ask us for the latest details.</p>
+                </div>
+
+                <div class="car-grid">
+                    <article class="car-card">
+                        <img src="../../images/cars/car1.jpg" alt="Example: 2018 Toyota Aqua, silver" width="600" height="400" loading="lazy">
+                        <div class="car-body">
+                            <h3>Toyota Aqua</h3>
+                            <ul class="specs">
+                                <li>2018</li>
+                                <li>45,000 km</li>
+                                <li>Hybrid</li>
+                                <li>Automatic</li>
+                            </ul>
+                            <div class="car-foot">
+                                <span class="price">Price on enquiry</span>
+                                <a class="btn btn-small" href="contact.html?car=toyota-aqua-2018">Enquire</a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="car-card">
+                        <img src="../../images/cars/car2.jpg" alt="Example: 2016 Honda Fit, white" width="600" height="400" loading="lazy">
+                        <div class="car-body">
+                            <h3>Honda Fit</h3>
+                            <ul class="specs">
+                                <li>2016</li>
+                                <li>62,000 km</li>
+                                <li>Petrol</li>
+                                <li>Automatic</li>
+                            </ul>
+                            <div class="car-foot">
+                                <span class="price">Price on enquiry</span>
+                                <a class="btn btn-small" href="contact.html?car=honda-fit-2016">Enquire</a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="car-card">
+                        <img src="../../images/cars/car3.jpg" alt="Example: 2019 Mazda CX-5, dark blue" width="600" height="400" loading="lazy">
+                        <div class="car-body">
+                            <h3>Mazda CX-5</h3>
+                            <ul class="specs">
+                                <li>2019</li>
+                                <li>38,000 km</li>
+                                <li>Petrol</li>
+                                <li>4WD</li>
+                            </ul>
+                            <div class="car-foot">
+                                <span class="price">Price on enquiry</span>
+                                <a class="btn btn-small" href="contact.html?car=mazda-cx5-2019">Enquire</a>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+            </section>
+
+            <!-- Closing call to action -->
+            <section class="wrap cta-band">
+                <div>
+                    <h2>Can't see the car you want?</h2>
+                    <p>Tell us the make, model and budget. We will search Japanese auctions and dealers for you.</p>
+                </div>
+                <a class="btn btn-primary" href="contact.html">Contact us</a>
+            </section>
+
+        </main>
+
+        <footer class="site-footer">
+            <div class="wrap footer-inner">
+                <p>&copy; Jutt Cars LTD. Tallaght, Dublin 24.</p>
+                <p><a href="contact.html">Contact</a> · <a href="faq.html">FAQ</a> · <a href="about.html">About</a></p>
+            </div>
+        </footer>
 
     </body>
 

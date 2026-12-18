@@ -4,23 +4,28 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>About | Jutt Cars</title>
-    <link rel="stylesheet" href="../../css/home.css">
+    <link rel="stylesheet" href="../../css/base.css">
+    <link rel="stylesheet" href="../../css/layout.css">
+    <link rel="stylesheet" href="../../css/components.css">
+    <link rel="stylesheet" href="../../css/pages/about.css">
 </head>
 <body>
-    <header>
+    <header class="site-header">
         <div class="brand">
             <a href="../pages/home.html" class="logo-link">
                 <img src="../../images/logo.png" alt="Jutt Cars logo" width="110" height="110">
             </a>
-            <h1>Jutt Cars</h1>
+            <p class="brand-name">Jutt Cars</p>
         </div>
 
-        <ul>
-            <li><a href="../pages/home.html">Home</a></li>
-            <li><a href="about.html">About</a></li>
-            <li><a href="../pages/contact.html">Contact</a></li>
-            <li><a href="../pages/faq.html">FAQ</a></li>
-        </ul>
+        <nav aria-label="Main">
+            <ul>
+                <li><a href="../pages/home.html">Home</a></li>
+                <li><a href="about.html" aria-current="page">About</a></li>
+                <li><a href="../pages/contact.html">Contact</a></li>
+                <li><a href="../pages/faq.html">FAQ</a></li>
+            </ul>
+        </nav>
     </header>
 
     <main class="about">
@@ -28,5 +33,12 @@
         <p>Write a short introduction about your business here: what you do, where you're based and why customers should choose you.</p>
         <p>Add a second paragraph with more detail, such as your experience, the types of vehicles you sell or service, and your opening hours.</p>
     </main>
+
+    <footer class="site-footer">
+        <div class="footer-inner">
+            <p>&copy; Jutt Cars LTD. Tallaght, Dublin 24.</p>
+            <p><a href="contact.html">Contact</a> · <a href="faq.html">FAQ</a> · <a href="about.html">About</a></p>
+        </div>
+    </footer>
 </body>
 </html>
